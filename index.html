@@ -235,6 +235,12 @@ h1 .hl{color:var(--green-deep)}
   padding:7px 14px;font-weight:700;font-size:14.5px;line-height:1.45;
 }
 .history-tags small{font-weight:600;opacity:.82}
+.field-tags{display:flex;flex-wrap:wrap;gap:7px}
+.field-tags span{
+  background:var(--surface-2);border:1px solid var(--line);color:var(--ink);
+  border-radius:999px;padding:6px 13px;font-weight:600;font-size:14.5px;line-height:1.45;
+}
+.history-rows dt{padding-top:7px}
 .history-rows{display:grid}
 .history-rows>div{
   display:grid;gap:3px;padding:13px 0;border-top:1px solid var(--line);
@@ -433,7 +439,7 @@ footer b{color:var(--ink)}
 
   <div class="block">
     <h2>자격·활동 이력</h2>
-    <p class="sub">수업의 바탕이 되는 자격과, 학교·지역사회 현장에서 이어 온 활동입니다.</p>
+    <p class="sub">자격과 현장 활동, 수상·선정을 한눈에 정리했습니다.</p>
     <div class="history-stack">
       <div class="card history-card">
         <h3>자격</h3>
@@ -455,19 +461,38 @@ footer b{color:var(--ink)}
         <dl class="history-rows">
           <div>
             <dt>학교·돌봄</dt>
-            <dd>의정부도시교육재단 해봄강사(특수반 독서수업) · 효자초 늘봄거점 보드게임강사 · 경의초 독서수업 강사 · 하늘누리지역아동센터·휴작은도서관 보드게임강사 · 공유학교 놀이수업(보드게임·융합놀이) · 루미온 어린이경제 CEO 수업(호암초)</dd>
+            <dd class="field-tags">
+              <span>해봄학교 · 특수반 독서</span>
+              <span>효자초 늘봄 · 보드게임</span>
+              <span>경의초 독서수업</span>
+              <span>하늘누리지역아동센터 · 보드게임</span>
+              <span>휴작은도서관 · 보드게임</span>
+              <span>공유학교 놀이수업</span>
+              <span>어린이경제 CEO 수업 · 호암초</span>
+            </dd>
           </div>
           <div>
             <dt>환경·지역사회</dt>
-            <dd>의정부지속가능협회 그린리더 환경강사 · 흥선에코리움 리본지기(환경수업·캠페인 체험부스) · 지속가능협의회 공동체위원회 위원 · 의정부시 여의주서포터즈</dd>
+            <dd class="field-tags">
+              <span>그린리더 환경강사</span>
+              <span>흥선에코리움 리본지기</span>
+              <span>지속가능협의회 공동체위원</span>
+              <span>여의주서포터즈</span>
+            </dd>
           </div>
           <div>
             <dt>진로</dt>
-            <dd>꿈비교육 진로강사</dd>
+            <dd class="field-tags">
+              <span>꿈비교육 진로강사</span>
+            </dd>
           </div>
           <div>
             <dt>공동체</dt>
-            <dd>엄마품아뜰리에품앗이(융합놀이수업) · 엄마샘아뜰리에품앗이 대표 · 엄마샘나눔학교(축제부스·봉사활동)</dd>
+            <dd class="field-tags">
+              <span>엄마품아뜰리에품앗이 · 융합놀이</span>
+              <span>엄마샘나눔학교</span>
+              <span>엄마샘아뜰리에품앗이 대표</span>
+            </dd>
           </div>
         </dl>
       </div>
@@ -475,11 +500,11 @@ footer b{color:var(--ink)}
       <div class="card history-card">
         <h3>수상·선정</h3>
         <ul class="award-list">
-          <li><b>2026</b><span>의정부시장 모범시민 표창 · 봉사활동과 선행 나눔 기여</span></li>
-          <li><b>2026</b><span>제4회 문화도시 정책페스타 우수상 · 정책 보물상 (의정부시·의정부문화관광재단)</span></li>
-          <li><b>2025</b><span>자원봉사 500시간 마일리지 대상자</span></li>
-          <li><b>2025</b><span>의정부 자원봉사센터 우수봉사 선정</span></li>
-          <li><b>2024</b><span>문화도시 정책마켓 정책경매 낙찰 · 탄소중립교육 활성화 조례</span></li>
+          <li><b>2026</b><span>의정부시장 모범시민 표창</span></li>
+          <li><b>2026</b><span>문화도시 정책페스타 우수상 · 정책 보물상</span></li>
+          <li><b>2025</b><span>자원봉사 500시간 마일리지</span></li>
+          <li><b>2025</b><span>의정부 우수봉사 선정</span></li>
+          <li><b>2024</b><span>문화도시 정책경매 낙찰 · 탄소중립교육 조례</span></li>
           <li><b>2019</b><span>평생학습원 유공자 표창</span></li>
         </ul>
       </div>
