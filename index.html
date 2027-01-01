@@ -227,6 +227,33 @@ h1 .hl{color:var(--green-deep)}
 .cred li::before{content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;border-radius:50%;background:var(--green)}
 .official-url{font-weight:700;color:var(--green-deep);word-break:break-all}
 .official-url:hover{text-decoration:underline;text-underline-offset:3px}
+.history-stack{display:grid;gap:16px}
+.history-card h3{font-size:18.5px;letter-spacing:-.01em;margin-bottom:14px}
+.history-tags{display:flex;flex-wrap:wrap;gap:8px}
+.history-tags span{
+  background:var(--green-soft);color:var(--green-deep);border-radius:999px;
+  padding:7px 14px;font-weight:700;font-size:14.5px;line-height:1.45;
+}
+.history-tags small{font-weight:600;opacity:.82}
+.history-rows{display:grid}
+.history-rows>div{
+  display:grid;gap:3px;padding:13px 0;border-top:1px solid var(--line);
+}
+.history-rows>div:first-child{border-top:none;padding-top:2px}
+.history-rows>div:last-child{padding-bottom:2px}
+.history-rows dt{color:var(--green-deep);font-weight:800;font-size:14.5px}
+.history-rows dd{color:var(--ink-2);font-size:15.5px}
+@media(min-width:720px){
+  .history-rows>div{grid-template-columns:132px 1fr;gap:18px}
+}
+.award-list{list-style:none;display:grid;gap:12px}
+@media(min-width:820px){.award-list{grid-template-columns:repeat(3,1fr)}}
+.award-list li{
+  background:var(--accent-soft);border-radius:16px;padding:16px 18px;
+  display:flex;gap:12px;align-items:flex-start;
+}
+.award-list b{color:var(--accent);font-size:15px;flex:none;padding-top:1px}
+.award-list span{font-size:15.5px;font-weight:600;line-height:1.55}
 
 .dm-big{
   display:flex;align-items:center;gap:16px;background:var(--green);color:#fff;
@@ -399,6 +426,58 @@ footer b{color:var(--ink)}
         <ul>
           <li>에듀플레이 보드게임 지도사 자격증 발급 가능</li>
           <li>에듀플레이 그림책 지도사 자격증 발급 가능</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h2>자격·활동 이력</h2>
+    <p class="sub">수업의 바탕이 되는 자격과, 학교·지역사회 현장에서 이어 온 활동입니다.</p>
+    <div class="history-stack">
+      <div class="card history-card">
+        <h3>자격</h3>
+        <div class="history-tags">
+          <span>실버인지융합지도사 2급 <small>· 별빛꿈 실버인지융합교육원</small></span>
+          <span>게임놀이지도사</span>
+          <span>장애인평생학습지도사</span>
+          <span>독서논술지도사</span>
+          <span>자원순환관리사</span>
+          <span>뇌마스터지도사 1급</span>
+          <span>AI 챗GPT지도사 1급</span>
+          <span>장애인인식지도사 1급</span>
+          <span>유아그림책지도사</span>
+        </div>
+      </div>
+
+      <div class="card history-card">
+        <h3>현장 활동</h3>
+        <dl class="history-rows">
+          <div>
+            <dt>학교·돌봄</dt>
+            <dd>의정부도시교육재단 해봄강사(특수반 독서수업) · 효자초 늘봄거점 보드게임강사 · 경의초 독서수업 강사 · 하늘누리지역아동센터·휴작은도서관 보드게임강사 · 공유학교 놀이수업(보드게임·융합놀이) · 루미온 어린이경제 CEO 수업(호암초)</dd>
+          </div>
+          <div>
+            <dt>환경·지역사회</dt>
+            <dd>의정부지속가능협회 그린리더 환경강사 · 흥선에코리움 리본지기(환경수업·캠페인 체험부스) · 지속가능협의회 공동체위원회 위원 · 의정부시 여의주서포터즈</dd>
+          </div>
+          <div>
+            <dt>진로</dt>
+            <dd>비상교육 진로강사</dd>
+          </div>
+          <div>
+            <dt>공동체</dt>
+            <dd>엄마샘아뜰리에품앗이 대표(융합놀이수업) · 엄마샘나눔학교(축제부스·봉사활동)</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="card history-card">
+        <h3>수상·선정</h3>
+        <ul class="award-list">
+          <li><b>2025</b><span>자원봉사 500시간 마일리지 대상자</span></li>
+          <li><b>2025</b><span>의정부 자원봉사센터 우수봉사 선정</span></li>
+          <li><b>2024</b><span>문화도시 정책마켓 정책경매 낙찰 · 탄소중립교육 활성화 조례</span></li>
         </ul>
       </div>
     </div>
