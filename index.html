@@ -235,23 +235,10 @@ h1 .hl{color:var(--green-deep)}
   padding:7px 14px;font-weight:700;font-size:14.5px;line-height:1.45;
 }
 .history-tags small{font-weight:600;opacity:.82}
-.field-tags{display:flex;flex-wrap:wrap;gap:7px}
-.field-tags span{
-  background:var(--surface-2);border:1px solid var(--line);color:var(--ink);
-  border-radius:999px;padding:6px 13px;font-weight:600;font-size:14.5px;line-height:1.45;
-}
-.history-rows dt{padding-top:7px}
-.history-rows{display:grid}
-.history-rows>div{
-  display:grid;gap:3px;padding:13px 0;border-top:1px solid var(--line);
-}
-.history-rows>div:first-child{border-top:none;padding-top:2px}
-.history-rows>div:last-child{padding-bottom:2px}
-.history-rows dt{color:var(--green-deep);font-weight:800;font-size:14.5px}
-.history-rows dd{color:var(--ink-2);font-size:15.5px}
-@media(min-width:720px){
-  .history-rows>div{grid-template-columns:132px 1fr;gap:18px}
-}
+.field-heading{font-size:18.5px;letter-spacing:-.01em;margin:6px 2px 12px}
+.field-card ul{margin-bottom:0}
+.field-card li{color:var(--ink);font-size:15.5px;margin-bottom:6px}
+.field-card li:last-child{margin-bottom:0}
 .award-list{list-style:none;display:grid;gap:12px}
 @media(min-width:820px){.award-list{grid-template-columns:repeat(3,1fr)}}
 .award-list li{
@@ -456,45 +443,42 @@ footer b{color:var(--ink)}
         </div>
       </div>
 
-      <div class="card history-card">
-        <h3>현장 활동</h3>
-        <dl class="history-rows">
-          <div>
-            <dt>학교·돌봄</dt>
-            <dd class="field-tags">
-              <span>해봄학교 · 특수반 독서</span>
-              <span>효자초 늘봄 · 보드게임</span>
-              <span>경의초 독서수업</span>
-              <span>하늘누리지역아동센터 · 보드게임</span>
-              <span>휴작은도서관 · 보드게임</span>
-              <span>공유학교 놀이수업</span>
-              <span>어린이경제 CEO 수업 · 호암초</span>
-            </dd>
-          </div>
-          <div>
-            <dt>환경·지역사회</dt>
-            <dd class="field-tags">
-              <span>그린리더 환경강사</span>
-              <span>흥선에코리움 리본지기</span>
-              <span>지속가능협의회 공동체위원</span>
-              <span>여의주서포터즈</span>
-            </dd>
-          </div>
-          <div>
-            <dt>진로</dt>
-            <dd class="field-tags">
-              <span>꿈비교육 진로강사</span>
-            </dd>
-          </div>
-          <div>
-            <dt>공동체</dt>
-            <dd class="field-tags">
-              <span>엄마품아뜰리에품앗이 · 융합놀이</span>
-              <span>엄마샘나눔학교</span>
-              <span>엄마샘아뜰리에품앗이 대표</span>
-            </dd>
-          </div>
-        </dl>
+      <div>
+        <h3 class="field-heading">현장 활동</h3>
+        <div class="grid three">
+          <article class="card prog field-card">
+            <p class="cat">학교·돌봄</p>
+            <h3>학교와 돌봄 현장</h3>
+            <ul>
+              <li>해봄학교 특수반 독서</li>
+              <li>효자초 늘봄 보드게임</li>
+              <li>경의초 독서수업</li>
+              <li>지역아동센터·작은도서관 보드게임</li>
+              <li>공유학교 놀이수업</li>
+              <li>어린이경제 CEO 수업</li>
+            </ul>
+          </article>
+          <article class="card prog field-card">
+            <p class="cat">환경·지역사회</p>
+            <h3>환경과 지역사회</h3>
+            <ul>
+              <li>그린리더 환경강사</li>
+              <li>흥선에코리움 리본지기</li>
+              <li>지속가능협의회 공동체위원</li>
+              <li>여의주서포터즈</li>
+            </ul>
+          </article>
+          <article class="card prog field-card">
+            <p class="cat">진로·공동체</p>
+            <h3>진로와 공동체</h3>
+            <ul>
+              <li>꿈비교육 진로강사</li>
+              <li>엄마품아뜰리에품앗이 융합놀이</li>
+              <li>엄마샘나눔학교</li>
+              <li>엄마샘아뜰리에품앗이 대표</li>
+            </ul>
+          </article>
+        </div>
       </div>
 
       <div class="card history-card">
